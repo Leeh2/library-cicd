@@ -1,0 +1,9 @@
+.library-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-shell {
+  flex: 1;
+}

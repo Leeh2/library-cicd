@@ -1,0 +1,29 @@
+.site-footer {
+  margin-top: auto;
+  padding: 18px 24px;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.footer-title {
+  margin: 0;
+  color: #374151;
+}
+
+.footer-title strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
